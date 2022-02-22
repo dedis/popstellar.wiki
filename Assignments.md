@@ -1,26 +1,28 @@
-# E-Voting (5 - 2 Scala)
+# Internal Consumption
 
-## Scala (2):
+## E-Voting (5 - 2 Scala)
+
+### Scala (2):
 
 - Double check everything
 - Censorship Resistant → Server-Server
 
-## Go (1):
+### Go (1):
 
 - DB Persistence
 - Server-Server Communication → Shuffling between nodes
 
-## Front-End
+### Front-End
 - Vote Encryption
 
-# Digital Cash (4)
+## Digital Cash (4)
 
-## Go
+### Go
 
-## Fe2
+### Fe2
 - Persistence
 
-## Stuff to do
+### Stuff to do
 - Message ID
 - Blob of transactions
 - Catchup: All messages, not since the last catchup.
