@@ -1,4 +1,4 @@
-# Internal Consumption
+This document is for internal consumption only
 
 ## E-Voting (5 - 2 Scala)
 
