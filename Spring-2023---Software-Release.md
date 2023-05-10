@@ -6,9 +6,13 @@ Define subsystems released: @TODO
 
 ## Schedule 
 Sample proposal schedule:
+
 **May 18th:** first release
+
 **May 25th:** second release
+
 **June 1st:** third release 
+
 **June 8th:** fourth and final release - Used on June 12th for the demonstration 
 
 ## Testing 
