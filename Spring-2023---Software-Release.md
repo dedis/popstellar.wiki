@@ -2,7 +2,8 @@ This wiki page serves as documentation for the software release in spring 2023.
 
 ## Scope 
 The features that need to be fully functional for the software release will be the **roll call**, **social media** and **elections**. 
-Define subsystems released: @TODO
+
+Define subsystems released: @TODO during global meeting 
 
 ## Schedule 
 Sample proposal schedule:
