@@ -5,6 +5,8 @@ The features that need to be fully functional for the software release will be t
 
 Define subsystems released: @TODO during global meeting 
 
+Some features will have to be disabled if they won't be showed at the demo (witnesses, clear app button etc... @TBD)
+
 ## Schedule 
 Sample proposal schedule:
 
