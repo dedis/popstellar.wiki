@@ -20,7 +20,7 @@ Sample proposal schedule:
 
 ## Testing 
 Keeping track of the testing process (manual / automated) 
-**Still empty for the moment** [Google Drive ](https://docs.google.com/spreadsheets/d/1BDt8riKe1FPCqJrS4TIZcGmDkOctii5ZzXW9rjioC6A/edit#gid=1573563175)
+[Google Spreadsheet](https://docs.google.com/spreadsheets/d/1BDt8riKe1FPCqJrS4TIZcGmDkOctii5ZzXW9rjioC6A/edit#gid=1573563175)
 
 ## Logistics 
 This [Github project](https://github.com/orgs/dedis/projects/6/views/2) was created to keep track of the release steps and tasks. The "Backlog" column contains the issues that need to be fixed for the release, the "In Progress" column contains the issues that are currently being worked on. When you start working on an issue from the Backlog you can move it to "In Progress". Finally, we have columns "Done in release x" to keep track of the bugs solved for each intermediary release. You can also see the progress of the releases in the [Milestones section](https://github.com/dedis/popstellar/milestones?with_issues=no).
