@@ -3,7 +3,7 @@ This wiki page serves as documentation for the software release in spring 2023.
 ## Scope 
 The features that need to be fully functional for the software release will be the **roll call**, **social media** and **elections**. 
 
-The subsystems released will be the scala backend and the web frontend.
+The subsystems released will be the **scala backend** and the **web frontend**.
 
 Some features will have to be disabled if they won't be showed at the demo (witnesses, clear app button etc... @TBD)
 
