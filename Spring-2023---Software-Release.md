@@ -19,7 +19,7 @@ Sample proposal schedule:
 **June 8th:** fourth and final release - Used on June 12th for the demonstration 
 
 ## Testing 
-Keeping track of the testing process (manual / automated) 
+Keeping track of the testing for each release (manual / automated) 
 [Google Spreadsheet](https://docs.google.com/spreadsheets/d/1BDt8riKe1FPCqJrS4TIZcGmDkOctii5ZzXW9rjioC6A/edit#gid=1573563175)
 
 ## Logistics 
