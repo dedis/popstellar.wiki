@@ -10,9 +10,9 @@ Some features will have to be disabled if they won't be showed at the demo (witn
 ## Schedule 
 Sample proposal schedule:
 
-**May 18th:** [first release](https://github.com/dedis/popstellar/releases/tag/all-v1.12-alpha) 
+**May 18th:** [first release](https://github.com/dedis/popstellar/releases/tag/all-v2.0-alpha) 
 
-**May 25th:** second release
+**May 25th:** [second release] (https://github.com/dedis/popstellar/releases/tag/all-v2.0-beta)
 
 **June 1st:** third release 
 
