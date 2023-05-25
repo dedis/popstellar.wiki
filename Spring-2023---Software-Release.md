@@ -5,14 +5,14 @@ The features that need to be fully functional for the software release will be t
 
 The subsystems released will be the **scala backend** and the **web frontend**.
 
-Some features will have to be disabled if they won't be showed at the demo (witnesses, clear app button etc... @TBD)
+Some features will have to be disabled if they won't be showed at the demo: witnessing, digital cash and connection to test servers.
 
 ## Schedule 
 Sample proposal schedule:
 
 **May 18th:** [first release](https://github.com/dedis/popstellar/releases/tag/all-v2.0-alpha) 
 
-**May 25th:** [second release] (https://github.com/dedis/popstellar/releases/tag/all-v2.0-beta)
+**May 25th:** [second release](https://github.com/dedis/popstellar/releases/tag/all-v2.0-beta)
 
 **June 1st:** third release 
 
