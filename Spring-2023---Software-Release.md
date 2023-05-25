@@ -5,7 +5,7 @@ The features that need to be fully functional for the software release will be t
 
 The subsystems released will be the **scala backend** and the **web frontend**.
 
-Some features will have to be disabled if they won't be showed at the demo: witnessing, digital cash and connection to test servers.
+Some features will have to be **disabled **if they won't be showed at the demo: **witnessing**, **digital cash** and **connection to test servers**.
 
 ## Schedule 
 Sample proposal schedule:
