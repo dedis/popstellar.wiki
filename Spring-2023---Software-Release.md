@@ -14,7 +14,7 @@ Sample proposal schedule:
 
 **May 25th:** [second release](https://github.com/dedis/popstellar/releases/tag/all-v2.0-beta)
 
-**June 1st:** third release 
+**June 1st:** [third release](https://github.com/dedis/popstellar/releases/tag/all-v2.0-gamma) 
 
 **June 8th:** fourth and final release - Used on June 12th for the demonstration 
 
